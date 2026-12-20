@@ -14,9 +14,9 @@ const SITE = {
   name: "Pepe Sen",
   tagline: "digital media / photography / installations",
   statement:
-    "truth, if it exists,is not a pointbut a pattern —visible only where two waves cross.",
+    "hello earth",
   location: "Bremen, DE",
-  email: "msen@hfk-bremen.de.com", // TODO: your public email
+  email: "msen@hfk-bremen.de.com", // 
   links: [
     { label: "GitHub", url: "https://github.com/DrBourgeois" },
   ],
